@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aaalleeyyyy’s — Future-Ready Tech Education</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="online-courses.css">
+</head>
+<body>
+
+<!-- Progress Bar -->
+<div id="progress-bar"></div>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close-btn" onclick="closeMobileMenu()">✕</button>
+  <a href="#hero" onclick="closeMobileMenu()">Home</a>
+  <a href="#courses" onclick="closeMobileMenu()">Courses</a>
+  <a href="#features" onclick="closeMobileMenu()">Features</a>
+  <a href="#path" onclick="closeMobileMenu()">Learning Path</a>
+  <a href="#testimonials" onclick="closeMobileMenu()">Testimonials</a>
+  <a href="#instructors" onclick="closeMobileMenu()">Instructors</a>
+  <a href="#cta" onclick="closeMobileMenu()">Enroll</a>
+</div>
+
+<!-- Navbar -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-dot"></span>
+        <span>Aaalleeyyyy’s<span style="-webkit-text-fill-color:var(--text)">
+          Code Canvas</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#hero" class="active">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#features">Features</a>
+        <a href="#path">Path</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#instructors">Instructors</a>
+      </div>
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" class="search-input" placeholder="Search courses..." oninput="filterCourses(this.value)">
+        </div>
+        <button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme" id="themeBtn">🌙</button>
+        <a href="#cta" class="btn btn-primary" style="padding:0.6rem 1.25rem;font-size:0.85rem;">Enroll </a>
+        <button class="hamburger" onclick="openMobileMenu()" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-label">🎓 #1 Online Tech Academy in Pakistan</div>
+        <h1 class="hero-title">
+          <span class="line"><span>Upgrade Your</span></span>
+          <span class="line"><span class="highlight">Skills</span><span> with</span></span>
+          <span class="line"><span>Professional Courses</span></span>
+        </h1>
+        <p class="hero-sub">Master Web Development, CIT, DIT, and Graphic Designing with expert instructors, live classes, and industry-recognized certificates.</p>
+        <div class="hero-btns">
+          <a href="#courses" class="btn btn-primary">🚀 Explore Courses</a>
+          <a href="#cta" class="btn btn-outline">Enroll Now →</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <strong id="counter1">0</strong>
+            <span>Students Enrolled</span>
+          </div>
+          <div class="hero-stat">
+            <strong id="counter2">0</strong>
+            <span>Courses Available</span>
+          </div>
+          <div class="hero-stat">
+            <strong id="counter3">0</strong>
+            <span>Expert Instructors</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-orb">
+          <div class="orb-ring"></div>
+          <div class="orb-ring"></div>
+          <div class="orb-ring"></div>
+          <div class="orb-center">🎓</div>
+        </div>
+        <div class="floating-icon fi-1" title="HTML5">
+          <span style="font-size:1.6rem">🌐</span>
+        </div>
+        <div class="floating-icon fi-2" title="CSS3">
+          <span style="font-size:1.6rem">🎨</span>
+        </div>
+        <div class="floating-icon fi-3" title="JavaScript">
+          <span style="font-size:1.6rem">⚡</span>
+        </div>
+        <div class="floating-icon fi-4" title="Photoshop">
+          <span style="font-size:1.6rem">🖼️</span>
+        </div>
+        <div class="floating-icon fi-5" title="Illustrator">
+          <span style="font-size:1.6rem">✏️</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Counters -->
+<section id="counters">
+  <div class="container">
+    <div class="counters-wrap reveal">
+      <div class="counter-item">
+        <strong data-target="12500" class="counter">0</strong>
+        <span>Students Enrolled</span>
+      </div>
+      <div class="counter-item">
+        <strong data-target="24" class="counter">0</strong>
+        <span>Courses Available</span>
+      </div>
+      <div class="counter-item">
+        <strong data-target="98" class="counter">0</strong>
+        <span>Success Rate %</span>
+      </div>
+      <div class="counter-item">
+        <strong data-target="15" class="counter">0</strong>
+        <span>Expert Instructors</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Courses Section -->
+<section id="courses">
+  <div class="container">
+    <div class="courses-head">
+      <div>
+        <div class="section-tag">Our Programs</div>
+        <h2 class="section-title">Featured <span class="highlight">Courses</span></h2>
+        <p class="section-sub">Choose from our professionally designed programs built to get you career-ready fast.</p>
+      </div>
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all">All Courses</button>
+        <button class="filter-tab" data-filter="web">Web Dev</button>
+        <button class="filter-tab" data-filter="it">IT Courses</button>
+        <button class="filter-tab" data-filter="design">Design</button>
+      </div>
+    </div>
+    <div class="courses-grid" id="coursesGrid">
+
+      <div class="course-card reveal" data-category="web">
+        <div class="course-img web-dev">
+          <span>💻</span>
+          <div class="course-badge badge-hot">🔥 HOT</div>
+        </div>
+        <div class="course-body">
+          <div class="course-level"><span class="level-dot"></span> Beginner to Advanced</div>
+          <h3 class="course-title">Full Stack Web Development</h3>
+          <p class="course-desc">Master HTML, CSS, JavaScript, React, Node.js, and databases to build complete web applications from scratch.</p>
+          <div class="course-meta">
+            <span>⏱ 6 Months</span>
+            <span>📚 72 Lessons</span>
+            <span>⭐ 4.9</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">PKR 15,000</span>
+            <button class="btn-card" onclick="openModal('Web Development')">View Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card reveal" data-category="it" style="transition-delay:0.1s">
+        <div class="course-img cit">
+          <span>🖥️</span>
+          <div class="course-badge badge-new">✨ NEW</div>
+        </div>
+        <div class="course-body">
+          <div class="course-level"><span class="level-dot" style="background:var(--accent3)"></span> Beginner</div>
+          <h3 class="course-title">CIT — Certificate in IT</h3>
+          <p class="course-desc">Foundational IT concepts, computer hardware, MS Office, networking basics, and essential digital skills for the modern workplace.</p>
+          <div class="course-meta">
+            <span>⏱ 3 Months</span>
+            <span>📚 36 Lessons</span>
+            <span>⭐ 4.7</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">PKR 8,000</span>
+            <button class="btn-card" onclick="openModal('CIT Course')">View Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card reveal" data-category="it" style="transition-delay:0.2s">
+        <div class="course-img dit">
+          <span>🔧</span>
+          <div class="course-badge badge-popular">⭐ POPULAR</div>
+        </div>
+        <div class="course-body">
+          <div class="course-level"><span class="level-dot" style="background:var(--accent2)"></span> Intermediate</div>
+          <h3 class="course-title">DIT — Diploma in IT</h3>
+          <p class="course-desc">Advanced IT skills including database management, system administration, programming fundamentals, and network security.</p>
+          <div class="course-meta">
+            <span>⏱ 1 Year</span>
+            <span>📚 96 Lessons</span>
+            <span>⭐ 4.8</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">PKR 20,000</span>
+            <button class="btn-card" onclick="openModal('DIT Course')">View Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card reveal" data-category="design" style="transition-delay:0.3s">
+        <div class="course-img graphic">
+          <span>🎨</span>
+          <div class="course-badge badge-hot">🔥 HOT</div>
+        </div>
+        <div class="course-body">
+          <div class="course-level"><span class="level-dot" style="background:#ffd700"></span> All Levels</div>
+          <h3 class="course-title">Graphic Designing</h3>
+          <p class="course-desc">Learn Adobe Photoshop, Illustrator, CorelDRAW, logo design, branding, UI/UX principles, and print & digital media design.</p>
+          <div class="course-meta">
+            <span>⏱ 4 Months</span>
+            <span>📚 48 Lessons</span>
+            <span>⭐ 4.9</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">PKR 12,000</span>
+            <button class="btn-card" onclick="openModal('Graphic Designing')">View Details</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section id="features">
+  <div class="container">
+    <div class="features-inner">
+      <div class="reveal-left">
+        <div class="section-tag">Why Choose Us</div>
+        <h2 class="section-title">Learn Smarter,<br><span class="highlight">Grow Faster</span></h2>
+        <p class="section-sub">Everything you need to launch or level up your tech career, all in one place.</p>
+        <br>
+        <div class="features-list">
+          <div class="feature-card">
+            <div class="feature-icon">📡</div>
+            <h3>Live Online Classes</h3>
+            <p>Real-time sessions with Q&A and interactive learning.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">👨‍🏫</div>
+            <h3>Expert Instructors</h3>
+            <p>Learn from industry professionals with 10+ years experience.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🏆</div>
+            <h3>Certificates</h3>
+            <p>Industry-recognized certificates upon successful completion.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📼</div>
+            <h3>Recorded Lectures</h3>
+            <p>Revisit lessons anytime with lifetime access to recordings.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🛠️</div>
+            <h3>Practical Projects</h3>
+            <p>Build a real portfolio with hands-on project assignments.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">💬</div>
+            <h3>24/7 Support</h3>
+            <p>Dedicated support team and active student community.</p>
+          </div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="features-img-wrap">
+          <h3 style="font-family:var(--font-head);margin-bottom:1.5rem;font-size:1.1rem;">Tech Skills Coverage</h3>
+          <div class="tech-stack">
+            <div class="tech-row">
+              <span class="tech-name">HTML / CSS</span>
+              <div class="tech-bar-wrap"><div class="tech-bar" style="--w:0.95"></div></div>
+              <span class="tech-pct">95%</span>
+            </div>
+            <div class="tech-row">
+              <span class="tech-name">JavaScript</span>
+              <div class="tech-bar-wrap"><div class="tech-bar" style="--w:0.88"></div></div>
+              <span class="tech-pct">88%</span>
+            </div>
+            <div class="tech-row">
+              <span class="tech-name">React / Node</span>
+              <div class="tech-bar-wrap"><div class="tech-bar" style="--w:0.80"></div></div>
+              <span class="tech-pct">80%</span>
+            </div>
+            <div class="tech-row">
+              <span class="tech-name">Photoshop</span>
+              <div class="tech-bar-wrap"><div class="tech-bar" style="--w:0.92"></div></div>
+              <span class="tech-pct">92%</span>
+            </div>
+            <div class="tech-row">
+              <span class="tech-name">Illustrator</span>
+              <div class="tech-bar-wrap"><div class="tech-bar" style="--w:0.85"></div></div>
+              <span class="tech-pct">85%</span>
+            </div>
+            <div class="tech-row">
+              <span class="tech-name">Networking</span>
+              <div class="tech-bar-wrap"><div class="tech-bar" style="--w:0.78"></div></div>
+              <span class="tech-pct">78%</span>
+            </div>
+            <div class="tech-row">
+              <span class="tech-name">Databases</span>
+              <div class="tech-bar-wrap"><div class="tech-bar" style="--w:0.82"></div></div>
+              <span class="tech-pct">82%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Learning Path -->
+<section id="path">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <div class="section-tag" style="justify-content:center">Your Journey</div>
+      <h2 class="section-title">Learning <span class="highlight">Roadmap</span></h2>
+      <p class="section-sub" style="margin:0 auto">A structured path from complete beginner to industry-ready professional.</p>
+    </div>
+    <div class="path-timeline">
+
+      <div class="path-step reveal">
+        <div class="path-step-left path-content">
+          <h3>🟢 Stage 1 — Beginner</h3>
+          <p>Start with the fundamentals of computers, the internet, and basic programming concepts.</p>
+          <div class="path-tags">
+            <span class="path-tag accent">HTML Basics</span>
+            <span class="path-tag accent">CSS Fundamentals</span>
+            <span class="path-tag">MS Office</span>
+            <span class="path-tag">Computer Basics</span>
+          </div>
+        </div>
+        <div class="path-node">
+          <div class="path-node-pulse"></div>
+          🌱
+        </div>
+        <div class="path-step-empty"></div>
+      </div>
+
+      <div class="path-step reveal">
+        <div class="path-step-empty"></div>
+        <div class="path-node">
+          <div class="path-node-pulse" style="border-color:var(--accent2)"></div>
+          ⚡
+        </div>
+        <div class="path-step-right path-content">
+          <h3>🔵 Stage 2 — Intermediate</h3>
+          <p>Build real projects and develop problem-solving skills with modern technologies.</p>
+          <div class="path-tags">
+            <span class="path-tag accent">JavaScript</span>
+            <span class="path-tag accent">Responsive Design</span>
+            <span class="path-tag">Photoshop</span>
+            <span class="path-tag">Networking</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="path-step reveal">
+        <div class="path-step-left path-content">
+          <h3>🟣 Stage 3 — Advanced</h3>
+          <p>Master frameworks, backend development, and advanced design for real-world applications.</p>
+          <div class="path-tags">
+            <span class="path-tag accent">React.js</span>
+            <span class="path-tag accent">Node.js</span>
+            <span class="path-tag">Adobe Suite</span>
+            <span class="path-tag">Databases</span>
+          </div>
+        </div>
+        <div class="path-node" style="border-color:var(--accent3)">
+          <div class="path-node-pulse" style="border-color:var(--accent3)"></div>
+          🚀
+        </div>
+        <div class="path-step-empty"></div>
+      </div>
+
+      <div class="path-step reveal">
+        <div class="path-step-empty"></div>
+        <div class="path-node" style="border-color:#ffd700">
+          🏆
+        </div>
+        <div class="path-step-right path-content">
+          <h3>🟡 Stage 4 — Professional</h3>
+          <p>Graduate with a portfolio, certificate, and full readiness for the job market.</p>
+          <div class="path-tags">
+            <span class="path-tag accent">Full Stack Dev</span>
+            <span class="path-tag accent">UI/UX Design</span>
+            <span class="path-tag">Portfolio</span>
+            <span class="path-tag">Career Ready</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <div class="section-tag" style="justify-content:center">Student Reviews</div>
+      <h2 class="section-title">What Our <span class="highlight">Students Say</span></h2>
+      <p class="section-sub" style="margin:0 auto">Real feedback from real students who transformed their careers.</p>
+    </div>
+    <br><br>
+    <div class="testimonials-slider reveal">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial-card">
+          <p class="t-text">"Aaalleeyyyy’s Code Canvas completely changed my life. I went from knowing nothing about programming to landing a full-stack developer job in just 8 months. The instructors are world-class!"</p>
+          <div class="t-author">
+            <div class="t-avatar" style="background:var(--grad)">AK</div>
+            <div>
+              <div class="t-name">Ahmed Khan</div>
+              <div class="t-role">Full Stack Developer @ TechCorp</div>
+              <div class="t-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="t-text">"The Graphic Designing course was exactly what I needed. Learned Photoshop and Illustrator from scratch. Now I run my own design studio. Best investment I've made!"</p>
+          <div class="t-author">
+            <div class="t-avatar" style="background:var(--grad2)">SR</div>
+            <div>
+              <div class="t-name">Sara Rehman</div>
+              <div class="t-role">Freelance Designer & Studio Owner</div>
+              <div class="t-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="t-text">"The DIT course gave me solid foundational knowledge in IT that helped me get into university and land a part-time tech job. The live classes and recordings are amazing!"</p>
+          <div class="t-author">
+            <div class="t-avatar" style="background:linear-gradient(135deg,#00d4ff,#6c63ff)">MH</div>
+            <div>
+              <div class="t-name">Muhammad Hassan</div>
+              <div class="t-role">IT Support Engineer</div>
+              <div class="t-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="t-text">"I took the CIT course while still in school. The practical approach and project-based learning helped me build real skills. Highly recommend for beginners!"</p>
+          <div class="t-author">
+            <div class="t-avatar" style="background:linear-gradient(135deg,#ff6b9d,#ffd700)">FN</div>
+            <div>
+              <div class="t-name">Fatima Noor</div>
+              <div class="t-role">CIT Graduate, Now Pursuing DIT</div>
+              <div class="t-stars">★★★★☆</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="t-text">"Excellent Web Development program! The React and Node.js sections were particularly detailed. I built 3 full projects and now have a solid portfolio for job hunting."</p>
+          <div class="t-author">
+            <div class="t-avatar" style="background:linear-gradient(135deg,#6c63ff,#ff6b9d)">ZA</div>
+            <div>
+              <div class="t-name">Zain Ali</div>
+              <div class="t-role">Junior Web Developer @ StartupPK</div>
+              <div class="t-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;gap:1rem;justify-content:center;margin-top:2rem">
+      <button class="slider-btn" onclick="slideTestimonials(-1)">←</button>
+      <div class="slider-nav" id="sliderNav">
+        <div class="slider-dot active" onclick="goToSlide(0)"></div>
+        <div class="slider-dot" onclick="goToSlide(1)"></div>
+        <div class="slider-dot" onclick="goToSlide(2)"></div>
+      </div>
+      <button class="slider-btn" onclick="slideTestimonials(1)">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- Instructors -->
+<section id="instructors">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-tag">Meet the Team</div>
+      <h2 class="section-title">Expert <span class="highlight">Instructors</span></h2>
+      <p class="section-sub">Learn from professionals who've worked in the industry and know what it takes to succeed.</p>
+    </div>
+    <div class="instructors-grid">
+      <div class="instructor-card reveal">
+        <div class="instructor-img" style="background:linear-gradient(135deg,#6c63ff,#00d4ff)"><span><img src="https://cdn-icons-png.freepik.com/256/4943/4943029.png?semt=ais_white_label" style="width: 50%; height: 50%; margin-left: 70px;"  alt=""></span></div>
+        <div class="instructor-body">
+          <h3>Usman Tariq</h3>
+          <div class="instructor-role">Lead Web Dev Instructor</div>
+          <div class="instructor-tags">
+            <span class="instructor-tag">React</span>
+            <span class="instructor-tag">Node.js</span>
+            <span class="instructor-tag">MongoDB</span>
+          </div>
+          <div class="instructor-rating">⭐ 4.9 · <span>1.2k students</span></div>
+        </div>
+      </div>
+      <div class="instructor-card reveal" style="transition-delay:0.1s">
+        <div class="instructor-img" style="background:linear-gradient(135deg,#ff6b9d,#6c63ff)"><span><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/960px-Adobe_Photoshop_CC_icon.svg.png" style="width: 50%; height: 50%; margin-left: 70px;"  alt=""></span></div>
+        <div class="instructor-body">
+          <h3>Hina Shah</h3>
+          <div class="instructor-role">Graphic Design Expert</div>
+          <div class="instructor-tags">
+            <span class="instructor-tag">Photoshop</span>
+            <span class="instructor-tag">Illustrator</span>
+            <span class="instructor-tag">UI/UX</span>
+          </div>
+          <div class="instructor-rating">⭐ 4.8 · <span>980 students</span></div>
+        </div>
+      </div>
+      <div class="instructor-card reveal" style="transition-delay:0.2s">
+        <div class="instructor-img" style="background:linear-gradient(135deg,#00d4ff,#6c63ff)"><span><img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" style="width: 45%; height: 45%; margin-left: 70px;"  alt=""></span></div>
+        <div class="instructor-body">
+          <h3>Ali Hassan</h3>
+          <div class="instructor-role">IT & Networking Specialist</div>
+          <div class="instructor-tags">
+            <span class="instructor-tag">Networking</span>
+            <span class="instructor-tag">Linux</span>
+            <span class="instructor-tag">Security</span>
+          </div>
+          <div class="instructor-rating">⭐ 4.7 · <span>760 students</span></div>
+        </div>
+      </div>
+      <div class="instructor-card reveal" style="transition-delay:0.3s">
+        <div class="instructor-img" style="background:linear-gradient(135deg,#ffd700,#ff6b9d)"><span><img src="https://cdn.iconscout.com/icon/free/png-256/free-php-logo-icon-svg-download-png-2284918.png?f=webp" style="width: 50%; height: 50%; margin-left: 70px;"  alt=""></span></div>
+        <div class="instructor-body">
+          <h3>Mariam Aslam</h3>
+          <div class="instructor-role">Full Stack & Database</div>
+          <div class="instructor-tags">
+            <span class="instructor-tag">Python</span>
+            <span class="instructor-tag">SQL</span>
+            <span class="instructor-tag">Django</span>
+          </div>
+          <div class="instructor-rating">⭐ 4.9 · <span>1.5k students</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="cta-bg"></div>
+  <div class="container">
+    <div class="cta-inner reveal">
+      <div class="section-tag">Limited Seats Available</div>
+      <h2 class="section-title">Ready to <span class="highlight">Transform</span><br>Your Career?</h2>
+      <p>Enroll today and get lifetime access to course materials, live sessions, and a community of 12,000+ learners.</p>
+      <div class="cta-btns">
+        <button class="btn btn-primary" onclick="openModal('General Enrollment')" style="font-size:1.1rem;padding:1rem 2.5rem">🚀 Enroll Today — Start Learning</button>
+        <a href="#courses" class="btn btn-outline" style="font-size:1.1rem;padding:1rem 2.5rem">Browse Courses →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo"><span class="highlight">Aaalleeyyyy’s</span> Code Canvas</div>
+        <p class="footer-desc">Pakistan's most trusted online platform for professional IT and design education. Build skills. Build careers.</p>
+        <div class="social-icons">
+          <a class="social-icon" href="#" title="Facebook">📘</a>
+          <a class="social-icon" href="#" title="Instagram">📷</a>
+          <a class="social-icon" href="#" title="YouTube">▶️</a>
+          <a class="social-icon" href="#" title="LinkedIn">💼</a>
+          <a class="social-icon" href="#" title="Twitter">🐦</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <div class="footer-links">
+          <a href="#hero">Home</a>
+          <a href="#courses">Courses</a>
+          <a href="#features">Features</a>
+          <a href="#path">Learning Path</a>
+          <a href="#instructors">Instructors</a>
+          <a href="#testimonials">Reviews</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Courses</h4>
+        <div class="footer-links">
+          <a href="#courses">Web Development</a>
+          <a href="#courses">CIT Course</a>
+          <a href="#courses">DIT Diploma</a>
+          <a href="#courses">Graphic Design</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Stay Updated</h4>
+        <p style="color:var(--text2);font-size:0.85rem;margin-bottom:0.75rem">Subscribe for new courses and learning resources.</p>
+        <div class="newsletter-form">
+          <input type="email" class="newsletter-input" placeholder="your@email.com">
+          <button class="newsletter-btn">→</button>
+        </div>
+        <br>
+        <h4>Contact Us</h4>
+        <form class="contact-form" onsubmit="return false">
+          <input type="text" class="contact-input" placeholder="Your Name">
+          <input type="email" class="contact-input" placeholder="Email Address">
+          <textarea class="contact-input" rows="3" placeholder="Your message..."></textarea>
+          <button class="contact-btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Aaalleeyyyy’s Code Canvas. All rights reserved. Made with 💜 in Pakistan.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll Top -->
+<button id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
+
+<!-- Enrollment Modal -->
+<div class="modal-overlay" id="enrollModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <h2>🎓 Enroll Now</h2>
+    <p id="modalCourse">Complete the form to secure your seat</p>
+    <form class="modal-form" onsubmit="handleEnroll(event)">
+      <input type="text" class="modal-input" placeholder="Full Name" required>
+      <input type="email" class="modal-input" placeholder="Email Address" required>
+      <input type="tel" class="modal-input" placeholder="Phone Number" required>
+      <select class="modal-input modal-select" required>
+        <option value="" disabled selected>Select a Course</option>
+        <option>Web Development (6 Months)</option>
+        <option>CIT Course (3 Months)</option>
+        <option>DIT Diploma (1 Year)</option>
+        <option>Graphic Designing (4 Months)</option>
+      </select>
+      <button type="submit" class="modal-submit">🚀 Confirm Enrollment</button>
+    </form>
+  </div>
+</div>
+
+<script src="online-courses.js"></script>
+
+</body>
+</html>
